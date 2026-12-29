@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#101619" />
+  <title>NEON COUNTY — Open City</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game"></div>
+  <div class="grain"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">N</span><div><b>NEON COUNTY</b><small>OPEN CITY // 1997</small></div></div>
+    <div class="district-tag"><i></i><span id="districtName">SAN PALOMA</span></div>
+    <div class="clock"><span id="clock">21:40</span><small>THU · 18 JUN</small></div>
+  </header>
+  <section class="mission-card"><span class="eyebrow">FREE ROAM</span><strong id="objective">The city is yours.</strong><small id="objectiveHint">Explore, find a ride, or make some noise.</small></section>
+  <div class="wanted" aria-label="wanted level"><span class="wanted-label">WANTED</span><div id="stars" class="stars">☆☆☆☆☆</div></div>
+  <div class="speed" id="speedBox"><b id="speed">000</b><span>KM/H</span></div>
+  <div class="minimap-frame"><div class="map-title">CITY GRID <span>LIVE</span></div><canvas id="minimap" width="180" height="180"></canvas><div class="map-legend"><i class="you-dot"></i> YOU <i class="cop-dot"></i> UNIT</div></div>
+  <div class="toast" id="toast"></div>
+  <div class="prompt" id="prompt"></div>
+  <div class="crosshair" id="crosshair"><i></i><i></i></div>
+  <div class="bottom-hud"><div class="health"><span>VITALS</span><div><i id="healthFill"></i></div><b id="healthNum">100</b></div><div class="ammo"><span>AMMO</span><b id="ammo">∞</b></div><div class="controls-hint"><kbd>WASD</kbd> MOVE <kbd>E</kbd> INTERACT <kbd>CLICK</kbd> FIRE</div></div>
+  <div id="startScreen" class="screen-cover">
+    <div class="cover-card">
+      <div class="cover-label"><span></span> THREE DISTRICTS. NO RULES.</div>
+      <h1>MAKE YOUR<br><em>OWN LUCK.</em></h1>
+      <p>Neon County is wide open. Walk the streets, borrow a set of wheels, and see how long you can stay ahead of the law.</p>
+      <button id="startButton">ENTER THE CITY <span>↗</span></button>
+      <div class="cover-foot"><span>01 / 03 CITIES</span><span>AFTER DARK, ANYTHING GOES</span></div>
+    </div>
+    <div class="cover-controls"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVE / DRIVE</span></div><div><kbd>E</kbd><span>ENTER / EXIT</span></div><div><kbd>CLICK</kbd><span>FIRE</span></div><div><kbd>SHIFT</kbd><span>SPRINT / NITRO</span></div></div>
+  </div>
+  <div id="pauseScreen" class="screen-cover hidden"><div class="cover-card pause-card"><div class="cover-label"><span></span> CITY PAUSED</div><h1>TAKE A<br><em>BREATHER.</em></h1><p>Press <kbd>ESC</kbd> to get back out there.</p><button id="resumeButton">BACK TO THE STREETS <span>↗</span></button></div></div>
+  <div class="mobile-controls" id="mobileControls"><div class="dpad"><button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div></div><div class="actions"><button data-action="interact">E</button><button data-action="fire">●</button><button data-action="sprint">⚡</button></div></div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
